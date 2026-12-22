@@ -8,4 +8,4 @@
 
 本 Wiki 的版本化来源在 [产品仓库 docs/wiki](https://github.com/Xinfei-Li/poe2-strategy-analyzer/tree/main/docs/wiki)。样例为合成数据。英文暂缓。
 
-[版本升级手册](https://github.com/Xinfei-Li/poe2-strategy-analyzer/wiki/Upgrade)
+[版本升级手册](Upgrade.md)
